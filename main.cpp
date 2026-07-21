@@ -47,27 +47,32 @@ int main()
               << "And if it's equal to random number? Wohooo!! You have won....the game.\n"
               << "So, now you know the rules. Enjoy!!\n\n";
 
-    game(chooseDifficulty());
 
-    std::cout << "Play again (y/n)? ";
-    char c {};
-    bool x {true};
-    while (x)
+    bool playAgain {true};
+    while (playAgain)
     {
-        std::cin >> c;
-        if ((c != 'y') && (c != 'n'))
-        {
-            std::cout << "Invalid input. Only y or n are allowed.\n";
-            continue;
-        }
-
-        x = false;
-    }
-
-    if (c == 'y')
         game(chooseDifficulty());
-    else
-        std::cout << "Thanks for playing!!\n";
+        std::cout << "Play again (y/n)? ";
+        char c {};
+        bool x {true};
+        while (x)
+       {
+           std::cin >> c;
+           if ((c != 'y') && (c != 'n'))
+           {
+               std::cout << "Invalid input. Only y or n are allowed.\n";
+               continue;
+           }
+
+           x = false;
+       }
+
+       if (c == 'n')
+       {
+           std::cout << "Thanks for playing!!\n";
+           playAgain = false;
+       }
+   }
         
     return 0;
 }
