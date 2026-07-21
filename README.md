@@ -13,14 +13,20 @@ A simple number guessing game written in C++.
 
 ## How to Build and Run
 1. **Clone the repository:**
+```bash
    git clone https://github.com/not-akash26/cpp-number-guessing-game.git
    cd cpp-number-guessing-game
+```
 
 2. **Compile the program:**
+```bash
    g++ main.cpp game.cpp PRNG.cpp -o number_guessing_game
+```
 
 3. **Run the game:**
+```bash
    ./number_guessing_game
+```
 
 ## Project Structure
 * main.cpp - Entry point and difficulty selection.
